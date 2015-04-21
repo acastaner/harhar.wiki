@@ -1,0 +1,3 @@
+Harhar is available in a .zip archive and doesn't require much of an installation. There are a few .dll to keep in the same folder as harhar.exe. You can get the zip file from this website: http://alarash.net/harhar
+
+Harhar has been tested on Windows 7 64 bits, Windows 8 64 bits and on Mono 3.2.8 for Linux. Any Linux distribution running this version or above of Mono should work - although we actually only tested CentOS 6.5 and Ubuntu 14.04.
